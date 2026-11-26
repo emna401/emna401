@@ -6,7 +6,7 @@ Développeuse **Full-Stack** passionnée par l'**Intelligence Artificielle** et 
 
 Titulaire d'une **Licence en Informatique de Gestion (mention Bien)**, j'ai réalisé de nombreux projets couvrant le développement web, mobile et desktop, l'IA, ainsi que la cybersécurité offensive et défensive.
 
-🌐 **Portfolio :** [emna-portfolio.netlify.app](https://emna-portfolio.netlify.app)
+🌐 **Portfolio :** [emna-portfolio.netlify.app](https://daoudemna.emnad2400.workers.dev/)
 
 ---
 
