@@ -58,6 +58,11 @@ Passionnée par l'automatisation de la sécurité et l'analyse de risques, je d�
 | **Mini Opérateur Télécom** | Simulation réseau complexe : Interconnexion BGP (Orange/Ooredoo), cœur OSPF redondant, DHCP/DNS. | Cisco Packet Tracer, BGP, OSPF |
 | **Labs CCNA 1 & 2** | Configuration avancée : VLANs, Router-on-a-Stick, ACLs, NAT, Port-Security, SSH sécurisé. | Cisco IOS, Packet Tracer |
 
+### 🔐 Sécurité Applicative, Biométrie & Audit
+
+| Projet | Description | Technologies |
+|--------|-------------|--------------|
+| **Fingerprint Recognition & Security Audit** | Conception et analyse technique d'un système de reconnaissance d'empreintes digitales (v3.0). Implémentation d'un pipeline de traitement d'images, extraction de minuties et matching biométrique 1:1 / 1:N. Réalisation d'un audit de sécurité couvrant JWT, RBAC, MFA/TOTP, chiffrement des données biométriques, gestion des accès et journalisation. Identification et priorisation des vulnérabilités avec un plan de remédiation. | Python, OpenCV, NumPy, FastAPI, Flask, PostgreSQL, SQLite, JWT, TOTP, RBAC, Fernet, Pytest |
 ---
 
 ## 💻 Compétences Techniques
